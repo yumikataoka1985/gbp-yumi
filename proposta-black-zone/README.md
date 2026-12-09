@@ -1,6 +1,6 @@
 # Black Zone Business Experience — Proposta comercial
 
-Proposta de parceria estratégica entre Yumi Kataoka e a Black Zone (16 páginas, A4 horizontal).
+Proposta de parceria estratégica idealizada por Yumi Kataoka e Waltinho para a Black Zone (16 páginas, A4 horizontal).
 
 ## Arquivos de entrega (`entrega/`)
 - `BLACK_ZONE_BUSINESS_EXPERIENCE_YUMI_KATAOKA.pdf` — alta resolução, para apresentação e impressão.
